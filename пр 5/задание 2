@@ -1,1 +1,6 @@
+print("Введите вес (кг) и рост (см) через пробел:")
+ves, rost_cm = map(float, input().split())
+rost_m = rost_cm / 100
+bmi = ves / (rost_m * rost_m)
+print(f"Ваш ИМТ: {bmi:.1f}")
 
