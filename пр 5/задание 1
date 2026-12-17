@@ -1,1 +1,7 @@
-епапааааааа
+nalog = 0.13
+dengi = float(input("Введите ваш годовой доход: "))
+summa_naloga = dengi * nalog
+dohod = dengi - summa_naloga
+print(f"Общая сумма дохода: {dengi:,.2f} руб.")
+print(f"Сумма рассчитанного налога: {summa_naloga:,.2f} руб.")
+print(f"Сумма после вычета налога: {dohod:,.2f} руб.")
