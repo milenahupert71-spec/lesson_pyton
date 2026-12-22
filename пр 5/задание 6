@@ -1,1 +1,17 @@
-
+import math
+def dlin(x1, y1, x2, y2):
+    return math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)
+def calk(a, b, c):
+    p = (a + b + c) / 2
+    return math.sqrt(p * (p - a) * (p - b) * (p - c))
+x1 = float(input("Введите x1: "))
+y1 = float(input("Введите y1: "))
+x2 = float(input("Введите x2: "))
+y2 = float(input("Введите y2: "))
+x3 = float(input("Введите x3: "))
+y3 = float(input("Введите y3: "))
+a = dlin(x1, y1, x2, y2)
+b = dlin(x2, y2, x3, y3)
+c = dlin(x1, y1, x3, y3)
+s = calk(a, b, c)
+print("Площадь треугольника:", round(s, 2))
