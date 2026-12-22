@@ -1,1 +1,6 @@
+spisok = ["хлеб", "молоко", "яйца"]
+spisok.append("сыр")
+print(spisok)
+b = set(spisok)
+print(b)
 
